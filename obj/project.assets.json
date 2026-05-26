@@ -8,19 +8,19 @@
     "net10.0": []
   },
   "packageFolders": {
-    "C:\\Users\\User\\.nuget\\packages\\": {}
+    "C:\\Users\\nijer\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\CSharp\\Funciones_Ejercicios\\Funciones_Ejercicios.csproj",
+      "projectUniqueName": "c:\\Funciones_ejercicios\\funciones_ejercicios\\Funciones_Ejercicios.csproj",
       "projectName": "Funciones_Ejercicios",
-      "projectPath": "C:\\CSharp\\Funciones_Ejercicios\\Funciones_Ejercicios.csproj",
-      "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-      "outputPath": "C:\\CSharp\\Funciones_Ejercicios\\obj\\",
+      "projectPath": "c:\\Funciones_ejercicios\\funciones_ejercicios\\Funciones_Ejercicios.csproj",
+      "packagesPath": "C:\\Users\\nijer\\.nuget\\packages\\",
+      "outputPath": "c:\\Funciones_ejercicios\\funciones_ejercicios\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\nijer\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [

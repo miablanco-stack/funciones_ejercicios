@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Funciones_ejercicios\\ejercicio1\\ejercicio1.csproj": {}
+    "c:\\Funciones_ejercicios\\funciones_ejercicios\\ejercicio1\\ejercicio1.csproj": {}
   },
   "projects": {
-    "C:\\Funciones_ejercicios\\ejercicio1\\ejercicio1.csproj": {
+    "c:\\Funciones_ejercicios\\funciones_ejercicios\\ejercicio1\\ejercicio1.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Funciones_ejercicios\\ejercicio1\\ejercicio1.csproj",
+        "projectUniqueName": "c:\\Funciones_ejercicios\\funciones_ejercicios\\ejercicio1\\ejercicio1.csproj",
         "projectName": "ejercicio1",
-        "projectPath": "C:\\Funciones_ejercicios\\ejercicio1\\ejercicio1.csproj",
+        "projectPath": "c:\\Funciones_ejercicios\\funciones_ejercicios\\ejercicio1\\ejercicio1.csproj",
         "packagesPath": "C:\\Users\\nijer\\.nuget\\packages\\",
-        "outputPath": "C:\\Funciones_ejercicios\\ejercicio1\\obj\\",
+        "outputPath": "c:\\Funciones_ejercicios\\funciones_ejercicios\\ejercicio1\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\nijer\\AppData\\Roaming\\NuGet\\NuGet.Config",
